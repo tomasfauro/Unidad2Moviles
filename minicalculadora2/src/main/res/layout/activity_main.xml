@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnCheckBox"
+        android:layout_width="171dp"
+        android:layout_height="79dp"
+        android:layout_marginTop="252dp"
+        android:backgroundTint="#1DE9B6"
+        android:text="Checkboxes"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnRadio"
+        android:layout_width="171dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="33dp"
+        android:backgroundTint="#D500F9"
+        android:text="Radio Buttons"
+        app:layout_constraintEnd_toEndOf="@+id/btnCheckBox"
+        app:layout_constraintStart_toStartOf="@+id/btnCheckBox"
+        app:layout_constraintTop_toBottomOf="@+id/btnCheckBox" />
+
+    <Button
+        android:id="@+id/btnSpinner"
+        android:layout_width="161dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#FF3D00"
+        android:text="Spinner"
+        app:layout_constraintEnd_toEndOf="@+id/btnRadio"
+        app:layout_constraintStart_toStartOf="@+id/btnRadio"
+        app:layout_constraintTop_toBottomOf="@+id/btnRadio" />
+</androidx.constraintlayout.widget.ConstraintLayout>

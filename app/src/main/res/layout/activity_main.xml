@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <ScrollView
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent" >
+
+
+
+    <LinearLayout
+
+        android:id="@+id/layout"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        tools:context=".MainActivity">
+
+
+        <TextView
+
+            android:id="@+id/tvEjemplos"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:gravity="center"
+            android:text="Ejemplos"
+            android:textColor="#C4474646"
+            android:textSize="34sp"
+            android:textStyle="bold|italic" />
+
+
+        <TextView
+
+            android:id="@+id/textView1"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="1. Cambiar color"
+            android:textSize="24sp" />
+
+
+        <TextView
+
+            android:id="@+id/text_color"
+
+            android:layout_width="215dp"
+
+            android:layout_height="wrap_content"
+
+            android:text="Texto color Material Indigo 500"
+            android:textColor="#A7FFF0"
+            android:textColorLink="#B9F6CA"
+            android:textSize="14sp" />
+
+        <TextView
+
+            android:id="@+id/textView2"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="2. Cambiar tamaño"
+            android:textColor="#040404"
+            android:textSize="24sp" />
+
+
+        <TextView
+
+            android:id="@+id/text_size_14sp"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tamaño de 14sp"
+            android:textColor="#C7BBBB" />
+
+
+        <TextView
+
+            android:id="@+id/text_size_16sp"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tamaño de 16sp"
+            android:textColor="#C7BBBB"
+            android:textSize="16sp" />
+
+
+        <TextView
+
+            android:id="@+id/text_size_20sp"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tamaño de 20sp"
+            android:textColor="#C7BBBB"
+            android:textSize="20sp" />
+
+
+        <TextView
+
+            android:id="@+id/text_size_24sp"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tamaño de 24sp"
+            android:textColor="#C7BBBB"
+            android:textSize="24sp" />
+
+        <TextView
+
+            android:id="@+id/textView3"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="3. Cambiar estilo de fuente"
+            android:textSize="24sp" />
+
+
+
+        <TextView
+
+            android:id="@+id/text_style_normal"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Estilo normal"/>
+
+
+        <TextView
+
+            android:id="@+id/text_style_bold"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Estilo en negrita"
+            android:textStyle="bold" />
+
+
+        <TextView
+
+            android:id="@+id/text_style_italic"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Estilo cursiva"
+            android:textStyle="italic" />
+
+
+        <TextView
+
+            android:id="@+id/text_style_combination"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Estilos cursiva y negrita"
+            android:textStyle="bold|italic" />
+
+
+        <TextView
+
+            android:id="@+id/textView4"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="4. Cambiar tipo de fuente"
+            android:textSize="24sp" />
+
+
+
+        <TextView
+
+            android:id="@+id/typeface_sans"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tipo de fuente sans" />
+
+
+
+        <TextView
+
+            android:id="@+id/typeface_serif"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tipo de fuente serif"/>
+
+
+
+        <TextView
+
+            android:id="@+id/typeface_monospace"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Tipo de fuente monospace" />
+
+
+
+        <TextView
+
+            android:id="@+id/textView5"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="5. Convertir urls en links clickeables" />
+
+
+
+        <TextView
+
+            android:id="@+id/autolink_url"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text=" https://developer.android.com" />
+
+
+
+        <TextView
+
+            android:id="@+id/textView6"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:text="6. Convertir a mayúsculas" />
+
+
+
+        <TextView
+
+            android:id="@+id/text_all_caps"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="www.google.com" />
+
+
+
+        <TextView
+
+            android:id="@+id/textView7"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:text="7. Cambiar familia tipográfica" />
+
+
+
+        <TextView
+
+            android:id="@+id/font_family1"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Sans Serif Condensed Medium" />
+
+
+
+        <TextView
+
+            android:id="@+id/font_family2"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Serif Monospace " />
+
+
+
+        <TextView
+
+            android:id="@+id/font_family3"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Casual" />
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
